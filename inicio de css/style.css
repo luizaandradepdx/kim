@@ -1,0 +1,101 @@
+ /* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  /* exemplo de fundo com gradiente semelhante ao das fotos */
+  background: linear-gradient(120deg, #4edfda, #c81c78);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container principal */
+.container {
+  background-color: #ffffff;
+  padding: 30px;
+  width: 450px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(171, 64, 64, 0.2);
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333333;
+}
+
+/* Estilo dos inputs e selects */
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 5px #4e73df;
+}
+
+/* Gênero e interesses */
+.genero, .interesses {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* Botões */
+.botoes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.cadastrar {
+  background-color: #1cc88a;
+  color: #fff;
+}
+
+.limpar {
+  background-color: #e74a3b;
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+
+  }
+}
